@@ -1,0 +1,12 @@
+{
+  "name": "shubh-aarambh-invitation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static wedding invitation with a local RSVP endpoint",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
